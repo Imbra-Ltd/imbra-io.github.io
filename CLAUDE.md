@@ -78,7 +78,7 @@ src/components/
 | Page                            | Path                                | Notes                                      |
 |---------------------------------|-------------------------------------|--------------------------------------------|
 | Homepage                        | `/`                                 | All main sections                          |
-| Pricing                         | `/pricing/`                         | Rate ladder, support, projects, worked examples; linked from nav and 404 |
+| Pricing                         | `/pricing/`                         | Two rates (ad hoc, quoted), support, projects, worked examples; linked from nav and 404 |
 | Book a call                     | `/book/`                            | Free-assessment explanation and scheduling link; dormant until a booking URL is set |
 | About                           | `/about/`                           | Company section and a pointer to the team page; linked from the nav and the footer |
 | Team                            | `/team/`                            | Founder cards (no images), each linking to a profile; linked from the nav |
