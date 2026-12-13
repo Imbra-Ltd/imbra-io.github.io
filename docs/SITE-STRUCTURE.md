@@ -44,7 +44,7 @@ technical investigation remains separately scoped and paid.
 | Home | `/` | Concise company overview, service pillars, selected problems, process, evidence and contact | Always |
 | Cases | `/cases/` and `/cases/<case>/` | Evidence from publishable real work | Do not expose an empty index |
 | Blog | `/blog/` and `/blog/<article>/` | Technical answers supporting solution pages | Expose when the first article is approved |
-| Pricing | `/pricing/` | Existing rate ladder and engagement rules | Preserve the existing canonical URL |
+| Pricing | `/pricing/` | Two published rates and engagement rules | Preserve the existing canonical URL |
 | Book a call | `/book/` | Free-assessment explanation and scheduling link | Live 20 September 2026. Scheduling is self-hosted in Nextcloud Calendar at `cloud.imbra.io`, linked out from `book.json` → `booking.url`. Emptying that field returns the page to dormant — noindex, out of the sitemap and out of the nav |
 | About | `/about/` | Company/founder background and full research publication list | In the nav after Delivery, and in the footer (changed 20 September 2026, once Research left the nav) |
 
