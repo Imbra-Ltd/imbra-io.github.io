@@ -1,12 +1,12 @@
 {
   "meta": {
     "title": "Pricing",
-    "description": "Three published hourly rates, set by how long you commit, for support and fixed-price projects alike. Worked examples and no hidden fees."
+    "description": "Two published hourly rates: €100 ad hoc, or from €70 for engagements of three months or more, for support and fixed-price projects alike. Worked examples and no hidden fees."
   },
   "intro": {
     "label": "Pricing",
     "heading": "Transparent by design.",
-    "sub": "Three published rates, plus a custom model: hourly support and fixed-price projects for engagements from ad hoc to 12+ months. The longer you commit, the lower the published rate. No hidden fees. All prices are exclusive of VAT — EU reverse charge applies for cross-border B2B transactions."
+    "sub": "Two published rates: ad hoc work with no commitment, and quoted engagements of three months or more. Your rate applies to hourly support and fixed-price projects alike. No hidden fees. All prices are exclusive of VAT — EU reverse charge applies for cross-border B2B transactions."
   },
   "sections": [
     { "label": "Rates", "target": "rates" },
@@ -19,12 +19,12 @@
       "id": "rates",
       "index": "1",
       "title": "Rates",
-      "model": "Per hour · published tiers or custom engagement",
-      "desc": "Three published rates, set by how long you commit, plus a custom model for 12+ month engagements. Your agreed rate applies to support and fixed-price projects alike — across the agreed scope.",
+      "model": "Per hour · ad hoc or quoted engagement",
+      "desc": "Ad hoc work at the published rate, or a quoted rate for an engagement of three months or more. Your agreed rate applies to support and fixed-price projects alike — across the agreed scope.",
       "callout": "We start with a free assessment: a conversation to understand your needs and see whether we are a good fit for each other. Neither side is obliged to proceed. Detailed technical investigation starts from €800 (one day), with scope and price agreed before proceeding.",
       "tiers": [
         {
-          "name": "Ad-hoc",
+          "name": "Ad hoc",
           "price": "€100",
           "period": "per hour · no commitment",
           "features": [
@@ -34,40 +34,21 @@
           ]
         },
         {
-          "name": "Quarterly",
-          "price": "€80",
-          "period": "per hour · 3-month minimum",
+          "name": "Quoted",
+          "price": "from €70",
+          "period": "per hour · 3 months or more",
           "features": [
-            "Minimum 40 hours / month",
-            "Hours reserved"
-          ],
-          "highlight": false
-        },
-        {
-          "name": "Semi-annual",
-          "price": "€70",
-          "period": "per hour · 6-month minimum",
-          "features": [
-            "Minimum 40 hours / month",
-            "Hours reserved"
+            "Minimum 40 hours / month, reserved for you",
+            "Rate set by monthly hours and length",
+            "Invoiced monthly in advance"
           ],
           "highlight": true
-        },
-        {
-          "name": "Custom",
-          "price": "Quote",
-          "period": "12+ month engagement",
-          "features": [
-            "Tailored scope and delivery plan",
-            "Capacity and budget agreed separately",
-            "Terms adapted to project needs"
-          ]
         }
       ],
       "terms": [
         {
-          "label": "Committed hours",
-          "value": "Cover support or projects, are billed whether used or not, and expire each month"
+          "label": "Reserved hours",
+          "value": "Cover support or projects, are invoiced on the 1st of each month in advance, are billed whether used or not, and expire each month"
         },
         {
           "label": "Extra hours",
@@ -83,13 +64,10 @@
         }
       ],
       "notes": [
-        "Detailed technical investigation examines code, logs or architecture and starts from €800 (one day). We agree its scope, deliverables, time limit and price, and obtain your approval before chargeable work starts.",
-        "You receive written findings covering risks and dependencies, options, a recommendation and a scoped estimate. You keep these findings whether or not you commission further work.",
-        "For systems we already understand, we use existing knowledge and documentation to identify any gaps. We agree only the investigation needed to scope the work; familiarity does not replace necessary checks.",
-        "Quarterly and Semi-annual require at least 40 reserved hours per month. This minimum is non-negotiable.",
+        "Detailed technical investigation examines code, logs or architecture and starts from €800 (one day). We agree its scope, deliverables, time limit and price before chargeable work starts. You receive written findings — risks, options, a recommendation and a scoped estimate — and keep them whether or not you commission further work.",
+        "Quoted engagements need at least 40 reserved hours a month for three months or more. More hours or a longer term earn a lower rate; capacity is typically around 120 hours a month, with the exact figure agreed in the contract.",
         "Reserved capacity is limited; commitments are accepted in order of signing.",
-        "Custom engagements are for 12+ month projects that need a tailored scope, delivery plan, capacity and budget. They do not imply unlimited work or a rate below €70 per hour. Capacity is typically around 120 hours per month, with the exact capacity and maximum agreed in the contract.",
-        "Response times, service levels, and expenses are defined in the Master Service Agreement; scheduling, scope, and deployment responsibilities in each Statement of Work."
+        "Response times, service levels, payment terms and expenses are defined in the Master Service Agreement; scheduling, scope and deployment responsibilities in each Statement of Work."
       ]
     },
     {
@@ -116,13 +94,14 @@
       "model": "Fixed price = estimated hours × your rate",
       "desc": [
         "Refactoring, new features, migrations, and integrations. Agreed technical investigation, where needed, informs the hour estimate; multiplied by your rate, it is the fixed price — written in the Statement of Work, item by item, before work starts.",
-        "The project consumes its estimated hours, not the hours actually worked. A project of at least 40 hours per month over three months or more earns the Quarterly rate; a six-month commitment may use the Semi-annual rate when agreed in writing.",
+        "The project consumes its estimated hours, not the hours actually worked. A project of at least 40 hours a month over three months or more is quoted like any engagement of that length; a shorter one runs at the ad hoc rate.",
         "Scope can change without a new Statement of Work. You may swap any item not yet started for new work of the same estimated hours; the price stays the same. Work that adds hours is agreed in a short written change note — the added hours × your rate — and approved before it starts."
       ],
       "guarantee": "If Imbra's estimate was too low, Imbra absorbs the difference.",
       "notes": [
         "A day is 8 hours.",
-        "For a reserved-capacity engagement, a fixed-price Statement of Work may allocate part of the paid monthly reservation to the project. Those hours are not invoiced again; the Statement of Work identifies the project allocation and remaining support capacity.",
+        "Projects of €3,000 or more need a 30–50% deposit before work starts.",
+        "For a quoted engagement, a fixed-price Statement of Work may allocate part of the paid monthly reservation to the project. Those hours are not invoiced again; the Statement of Work identifies the project allocation and remaining support capacity.",
         "Projects outside reserved capacity are quoted and invoiced separately. Additional work requires written approval and remains subject to availability."
       ]
     }
@@ -132,34 +111,19 @@
     "model": "Worked examples · excl. VAT",
     "items": [
       {
-        "title": "Small company — one legacy system",
-        "desc": "Quarterly term, renewed for a year. Two-day technical investigation of a mid-sized legacy test framework, then support at the 40-hour monthly minimum.",
+        "title": "Support — one legacy system",
+        "desc": "Quoted engagement at 40 hours a month, renewed for a year at a quoted €70. Two-day technical investigation of a mid-sized legacy test framework first.",
         "lines": [
           {
             "label": "Technical investigation — 16h × €100",
             "amount": "€1,600"
           },
           {
-            "label": "12 × 40h × €80",
-            "amount": "€38,400"
+            "label": "12 × 40h × €70",
+            "amount": "€33,600"
           }
         ],
-        "total": "€40,000 first year"
-      },
-      {
-        "title": "Large company — 100 installations",
-        "desc": "Semi-annual term, renewed after the six-month minimum, at an agreed 80 hours a month. Four-week technical investigation of a complex system estate, then support covering the agreed installations under one agreement.",
-        "lines": [
-          {
-            "label": "Technical investigation — 160h × €100",
-            "amount": "€16,000"
-          },
-          {
-            "label": "12 × 80h × €70",
-            "amount": "€67,200"
-          }
-        ],
-        "total": "€83,200 first year"
+        "total": "€35,200 first year"
       },
       {
         "title": "Project — small integration",
@@ -178,29 +142,18 @@
       },
       {
         "title": "Project — runtime migration",
-        "desc": "Quarterly term. A 400-hour project over four months, run with the client's own team — three-day technical investigation, then migration off an unsupported runtime.",
+        "desc": "A 400-hour project over four months at a quoted €75, run with the client's own team — three-day technical investigation, then migration off an unsupported runtime.",
         "lines": [
           {
             "label": "Technical investigation — 24h × €100",
             "amount": "€2,400"
           },
           {
-            "label": "Migration — 400h × €80",
-            "amount": "€32,000"
+            "label": "Migration — 400h × €75",
+            "amount": "€30,000"
           }
         ],
-        "total": "€34,400 fixed"
-      },
-      {
-        "title": "Emergency — business hours",
-        "desc": "No commitment. 8-hour engagement on an already-understood system, on a weekday, subject to availability.",
-        "lines": [
-          {
-            "label": "8h × €100",
-            "amount": "€800"
-          }
-        ],
-        "total": "€800"
+        "total": "€32,400 fixed"
       },
       {
         "title": "Emergency — weekend",
